@@ -1,6 +1,9 @@
+:home-page: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki
+
+
 *Wiki*
 
-* Home
+* {home-page}[Home]
 
 Setting up our environment
 
