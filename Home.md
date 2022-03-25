@@ -1,14 +1,8 @@
-= Mini Project - Automating MySQL Database migration to the cloud (AWS RDS MySQL instance)
 :stylesheet: boot-darkly.css
 :linkcss: boot-darkly.css
-:image-url-ironhack: https://user-images.githubusercontent.com/23629340/40541063-a07a0a8a-601a-11e8-91b5-2f13e4e6b441.png
 :my-name: Jorge Castro DAPT NOV2021
 :description:
 //:fn-xxx: Add the explanation foot note here bla bla
-:toc:
-:toc-title: In this mini-project I will be migrating a MySQL on-premises schema to a AWS     MySQL instance and automate the process.
-:toc-placement!:
-:toclevels: 5
 ifdef::env-github[]
 :sectnums:
 :tip-caption: :bulb:
@@ -47,18 +41,18 @@ ifndef::env-github[]
 :imagesdir: ./
 endif::[]
 
-image::{image-url-ironhack}[width=70]
 
-{my-name}
 
 image::https://user-images.githubusercontent.com/63274055/160199432-e971f77f-91d7-49a3-828e-23a5d7029530.png[width=800]
                                                      
 ====
 ''''
 ====
-toc::[]
+
 
 {description}
 
 == What do I want to accomplish and how?
+
+
 
