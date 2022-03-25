@@ -1,9 +1,12 @@
 :doc-dump: https://dev.mysql.com/doc/mysql-shell/8.0/en/mysql-shell-utilities-dump-instance-schema.html
 :doc-cli: https://awscli.amazonaws.com/v2/documentation/api/latest/reference/index.html
 :doc-js: https://jmespath.org/  
+:doc-load: https://dev.mysql.com/doc/mysql-shell/8.0/en/mysql-shell-utilities-load-dump.html
 
 
 {doc-dump}[MySQL documentation on the Instance Dump Utility, Schema Dump Utility, and Table Dump Utility]  
+
+{doc-load}[Documentation for MySQL Shell Dump Loading Utility]
 
 {doc-cli}[AWS CLI V2 documentation]  
 
