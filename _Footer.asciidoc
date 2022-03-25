@@ -1,2 +1,3 @@
+:doc-dump: https://dev.mysql.com/doc/mysql-shell/8.0/en/mysql-shell-utilities-dump-instance-schema.html
 
-FOOTER
+{doc-dump}[MySQL documentation on the Instance Dump Utility, Schema Dump Utility, and Table Dump Utility]
