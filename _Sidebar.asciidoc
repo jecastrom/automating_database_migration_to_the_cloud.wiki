@@ -5,7 +5,7 @@
 
 * {home-page}[Home]
 
-Setting up our environment
+`Setting up our environment`
 
 * Step 1
 
