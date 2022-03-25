@@ -59,14 +59,4 @@ image::https://user-images.githubusercontent.com/63274055/160199432-e971f77f-91d
 
 {description}
 
-
-
-== The tools to be used for the migration:
-
-* MySQL Shell 8.0.26 - on Windows 
-* MySQL Shell Dump & Load utilities
-* AWS account
-* AWS CLI v2 + JMESPath query language for JSON
-
-
-On the AWS CLI I have set the default outputs as json however I will specify to --output table option so the output is more aesthetically pleasing whenever possible.
+== What do I want to accomplish and how?
