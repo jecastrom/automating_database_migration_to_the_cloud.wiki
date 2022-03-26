@@ -1,5 +1,5 @@
 :home-page: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki
-
+:start: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Getting-Started
 
 *Wiki*
 
@@ -12,7 +12,7 @@
 `*_Setting up our environment_*`
 
 
-* Getting started
+* {start}[Getting Started]
 
 
 
