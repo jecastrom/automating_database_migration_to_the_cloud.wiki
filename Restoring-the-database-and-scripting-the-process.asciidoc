@@ -17,6 +17,7 @@ ifdef::env-github[]
 :idprefix:
 :idseparator: -
 :linkattrs:
+:banner: https://user-images.githubusercontent.com/63274055/160254383-fba6d3c3-6f83-4c1f-8eb0-974bc1bd4e2f.png
 :fontawesome-ref: http://fortawesome.github.io/Font-Awesome
 :icon-inline: {user-ref}/#inline-icons
 :icon-attribute: {user-ref}/#size-rotate-and-flip
@@ -41,7 +42,7 @@ ifndef::env-github[]
 :imagesdir: ./
 endif::[]
 
-
+image::{banner}[width=1200]
 
 == Restoring the database to AWS RDS (MySQL Shell JS mode)
 
