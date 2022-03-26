@@ -54,5 +54,6 @@ image::https://user-images.githubusercontent.com/63274055/160211479-26b3a741-56a
 
 == What do I want to accomplish and how?
 
+In this mini-project I will be migrating a MySQL on-premises schema to a AWS MySQL instance and automate the process to make it fast with little downtime.
 
-
+To achieve this I will use the Dump & Load utilities from MySQL Shell
