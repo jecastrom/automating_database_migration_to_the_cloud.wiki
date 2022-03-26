@@ -57,7 +57,7 @@ util.loadDump("sakila-aws", {threads: 16, deferTableIndexes: "all"})
 ''''
 ====
 
-== Script to automate the migration of on-premises MySQL databases to AWS RDS (Under development)
+== PowerShell Script to automate the migration of on-premises MySQL databases to AWS RDS (Under development)
 
 ```
 ### MySQL Shell commands
@@ -134,5 +134,12 @@ $params = '-u', $user, '-h', $host_, '-p', $pass
 
 
 & $mysqlsh @params -e util.loadDump("sakila-aws", { threads: 16, deferTableIndexes: "all" })
-```
 
+
+
+```
+====
+''''
+====
+
+== Bash script for DB migration to AWS RDS (In progress) 
