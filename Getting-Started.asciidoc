@@ -1,0 +1,103 @@
+:stylesheet: boot-darkly.css
+:linkcss: boot-darkly.css
+:my-name: Jorge Castro DAPT NOV2021
+:description:
+//:fn-xxx: Add the explanation foot note here bla bla
+ifdef::env-github[]
+:sectnums:
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+:experimental:
+:table-caption!:
+:example-caption!:
+:figure-caption!:
+:idprefix:
+:idseparator: -
+:linkattrs:
+:fontawesome-ref: http://fortawesome.github.io/Font-Awesome
+:icon-inline: {user-ref}/#inline-icons
+:icon-attribute: {user-ref}/#size-rotate-and-flip
+:video-ref: {user-ref}/#video
+:checklist-ref: {user-ref}/#checklists
+:list-marker: {user-ref}/#custom-markers
+:list-number: {user-ref}/#numbering-styles
+:imagesdir-ref: {user-ref}/#imagesdir
+:image-attributes: {user-ref}/#put-images-in-their-place
+:toc-ref: {user-ref}/#table-of-contents
+:para-ref: {user-ref}/#paragraph
+:literal-ref: {user-ref}/#literal-text-and-blocks
+:admon-ref: {user-ref}/#admonition
+:bold-ref: {user-ref}/#bold-and-italic
+:quote-ref: {user-ref}/#quotation-marks-and-apostrophes
+:sub-ref: {user-ref}/#subscript-and-superscript
+:mono-ref: {user-ref}/#monospace
+:css-ref: {user-ref}/#custom-styling-with-attributes
+:pass-ref: {user-ref}/#passthrough-macros
+endif::[]
+ifndef::env-github[]
+:imagesdir: ./
+endif::[]
+
+
+
+== The tools to be used for the migration:
+
+* MySQL Shell 8.0.26 - on Windows 
+* MySQL Shell Dump & Load utilities
+* AWS account
+* AWS CLI v2 + JMESPath query language for JSON
+
+
+On the AWS CLI I have set the default outputs as json however I will specify to --output table option so the output is more aesthetically pleasing whenever possible.
+
+== Important considerations before loading the DB to AWS
+
+* Make sure `Local_infile` configuration needs to be enabled.
+
+To check the status of the `Local_infile` variable:
+```
+show variables like 'local_infile';
+```
+To turn ON the variable:
+```
+SET PERSIST local_infile = 1;
+```
+
+* A common error message when loading databases to AWS RDS is:
+
+WARNING: Error processing schema •sakila• : You do not have the SUPER privilege and binary logging is enabled 
+(you want to use the less safe variable) 
+il.10adDump: You do not have the SUPER privilege and binary logging is enabled (you want to use t 
+he less safe 10 variable) (MYSQLSH 1419) 
+STUDENT 
+> disconnect 
+
+image::https://user-images.githubusercontent.com/63274055/159787786-84ca87ab-ade4-4e3b-9dba-1c28248e6055.png[width=800]
+[NOTE]
+====
+
+
+`*_Cause:_*` 
+
+The error arises when we try to import functions or triggers. The error arises only if the `binary logging` option, which is required for the replication, is `turned on` for the MySQL server.
+
+`*_Solutions:_*`
+
+* SUPER user privileges are required on the AWS RDS user running the import to be able to load 
+the database with `user defined SQL code`. This can be achieved by creating 
+a new Parameter Group, adding the log_bin_trust_function_creators and set its value to ’1′.
+
+The above steps should only be done temporarily in order to import databases. Once the import is complete, we should replace the custom parameter-group my the default one. This will ensure that the AWS RDS instance remains secure.The above steps should only be done temporarily in order to import databases. Once the import is complete, we should replace the custom parameter-group my the default one. This will ensure that the AWS RDS instance remains secure.
+
+In this case I want to be able to import the Sakila database with all the store procedures, triggers and functions it has already done by me.
+
+
+====
+
+====
+''''
+====
+                                                     
