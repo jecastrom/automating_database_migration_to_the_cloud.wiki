@@ -1,6 +1,7 @@
 :home-page: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki
 :start: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Getting-Started
 :export: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Exporting-the-database
+:preimport: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Before-the-import
 
 *Wiki*
 
@@ -21,3 +22,8 @@
 
 * {export}[Exporting the database]
 
+====
+''''
+====
+
+* {preimport}[Before importing the database]
