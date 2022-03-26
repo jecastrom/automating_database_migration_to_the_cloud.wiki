@@ -2,6 +2,7 @@
 :start: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Getting-Started
 :export: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Exporting-the-database
 :preimport: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Before-the-import
+:last: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Restoring-the-database-and-scripting-the-process
 
 *Wiki*
 
@@ -27,3 +28,9 @@
 ====
 
 * {preimport}[Before importing the database]
+
+====
+''''
+====
+
+* {last}[Restoring the database to AWS RDS and scripting the process]
