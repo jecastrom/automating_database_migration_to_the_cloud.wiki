@@ -12,9 +12,7 @@
 `*_Setting up our environment_*`
 
 
-* Step 1
+* Getting started
 
-* Step 2
 
-* Step 3
 
