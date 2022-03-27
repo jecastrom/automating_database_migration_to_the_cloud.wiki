@@ -78,8 +78,7 @@ aws rds describe-db-engine-versions `
 To be able to create a new parameter-group, the parameter-group-family is required.
 
 ```
-aws rds describe-db-parameter-groups `
-    --output table
+aws rds describe-db-parameter-groups
 ```
 
 
