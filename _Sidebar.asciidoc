@@ -2,7 +2,7 @@
 :start: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Getting-Started
 :export: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Exporting-the-database
 :preimport: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Before-the-import
-:last: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Restoring-the-database-and-scripting-the-process
+:last: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Restoring-the-database
 :auto: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Automating-the-DB-migration
 *Wiki*
 
