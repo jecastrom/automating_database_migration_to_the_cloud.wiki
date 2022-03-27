@@ -1,7 +1,7 @@
 :home-page: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki
 :start: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Getting-Started
 :export: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Exporting-the-database
-:preprov: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Before-the-import
+:preprov: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Before-provisioning-the-AWS-RDS
 :prov: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Provisioning-the-AWS-RDS-instance
 :last: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Restoring-the-database
 :auto: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Automating-the-DB-migration
