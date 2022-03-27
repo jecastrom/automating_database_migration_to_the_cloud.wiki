@@ -104,7 +104,7 @@ Now we have the database access credentials:
 * Endpoint: sakila-aws.cxrtws4xiav1.eu-central-1.rds.amazonaws.com
 * Master-password: my-password
 
-image::https://user-images.githubusercontent.com/63274055/160070801-db7beb24-b30a-4ba2-b08c-2b917c824d8f.png[width=800]
+
 === Associate the new parameter-group to the new RDS instance
 
 ```bash
@@ -140,4 +140,15 @@ aws ec2 authorize-security-group-ingress `
     --protocol tcp --port 3306 `
     --cidr 52.47.83.107/32
 ```
+====
+''''
+====
+
+image::https://user-images.githubusercontent.com/63274055/160298679-57d6e001-3c97-4fbc-b369-6c4c2fb41449.gif[width=800]
+
+====
+''''
+====
+
+
 
