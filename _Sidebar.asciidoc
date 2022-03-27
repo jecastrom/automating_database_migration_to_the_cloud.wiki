@@ -33,7 +33,7 @@
 ''''
 ====
 
-* {last}[`*_Restoring the database to AWS RDS and scripting the process_*`]
+* {last}[`*_Restoring the database to AWS RDS_*`]
 
 ====
 ''''
