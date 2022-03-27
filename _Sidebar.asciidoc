@@ -7,7 +7,7 @@
 :auto: https://github.com/jecastrom/automating_database_migration_to_the_cloud/wiki/Automating-the-DB-migration
 == Project Step-by-step
 
-* {home-page}[`*_Home_*`]
+=== * {home-page}[`*_Home_*`]
 
 
 ====
@@ -16,38 +16,38 @@
 
 
 
-* {start}[`*_Getting Started_*`]
+=== * {start}[`*_Getting Started_*`]
 
 ====
 ''''
 ====
 
-* {export}[`*_Exporting the schema_*`]
+=== * {export}[`*_Exporting the schema_*`]
 
 ====
 ''''
 ====
 
-* {preprov}[`*_Before provisioning the new RDS instance_*`]
+=== * {preprov}[`*_Before provisioning the new RDS instance_*`]
 
 ====
 ''''
 ====
 
-* {prov}[`*_Provisioning the new RDS instance_*`]
+=== * {prov}[`*_Provisioning the new RDS instance_*`]
 
 ====
 ''''
 ====
 
-* {last}[`*_Restoring the database to AWS RDS_*`]
+=== * {last}[`*_Restoring the database to AWS RDS_*`]
 
 ====
 ''''
 ====
 
 
-* {auto}[`*_Automating the process_*`]
+=== * {auto}[`*_Automating the process_*`]
 
 
 
