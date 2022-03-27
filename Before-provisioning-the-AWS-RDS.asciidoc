@@ -124,7 +124,7 @@ This allows Amazon RDS to fully complete the create action before the parameter 
 ''''
 ====
 
-image::https://user-images.githubusercontent.com/63274055/160283261-6f8ef6fc-fe25-4ae3-bfe8-4c5b22588c5e.gif[width=900]
+image::https://user-images.githubusercontent.com/63274055/160284366-8f290b43-0ff8-4dda-9856-466db7a61a5e.gif[width=900]
 
 ====
 ''''
