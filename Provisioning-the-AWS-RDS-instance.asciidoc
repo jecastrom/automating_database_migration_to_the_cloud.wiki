@@ -144,7 +144,7 @@ aws ec2 authorize-security-group-ingress `
 ''''
 ====
 
-image::https://user-images.githubusercontent.com/63274055/160298679-57d6e001-3c97-4fbc-b369-6c4c2fb41449.gif[width=800]
+image::https://user-images.githubusercontent.com/63274055/160298679-57d6e001-3c97-4fbc-b369-6c4c2fb41449.gif[width=900]
 
 ====
 ''''
