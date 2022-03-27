@@ -67,7 +67,7 @@ There are a few options available:
 
 . When having small databases, you can simply create a new RDS instance and manually import your data using the MySQL command-line tool.
 
-. Similar to the mysqldump utility, the Dump & Load utilities from MySQL shell can be used, especially for loading databases of large sizes as this tool was built thinking on performance and speed.
+. Similar to the mysqldump utility, the Dump & Load utilities from MySQL shell can be used, especially for loading databases of large sizes as this tool was built thinking on performance speed and ease of use.
 
 Here I will use the Dump & Load utilities from MySQL Shell.
 
