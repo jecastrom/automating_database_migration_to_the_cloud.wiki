@@ -28,7 +28,7 @@
 ''''
 ====
 
-=== * {preprov}[`*_Before provisioning the new RDS instance_*`]
+=== * {preprov}[`*_Before provisioning the RDS instance_*`]
 
 ====
 ''''
