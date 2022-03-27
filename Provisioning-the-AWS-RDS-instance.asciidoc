@@ -118,7 +118,7 @@ aws rds modify-db-instance `
 ====
 
 
-=== Obtain Security Group details
+=== Obtain Security Group name
 
 ```bash
 aws rds describe-db-security-groups
