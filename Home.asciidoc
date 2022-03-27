@@ -69,7 +69,7 @@ There are a few options available:
 
 . Similar to the mysqldump utility, the Dump & Load utilities from MySQL shell can be used, especially for loading databases of large sizes as this tool was built thinking on performance speed and ease of use.
 
-Here I will use the Dump & Load utilities from MySQL Shell.
+Here I will focus on using the Dump & Load utilities from MySQL Shell.
 
 
 
