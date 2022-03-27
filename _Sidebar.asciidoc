@@ -21,7 +21,7 @@
 ''''
 ====
 
-* {export}[`*_Exporting the database_*`]
+* {export}[`*_Exporting the schema*`]
 
 ====
 ''''
