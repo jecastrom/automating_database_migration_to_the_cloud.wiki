@@ -66,7 +66,8 @@ Here we verify the MySQL engine supported versions by AWS RDS, our MySQL databas
 ```bash
 aws rds describe-db-engine-versions `
     --engine mysql `
-    --engine-version 8.0.26
+    --engine-version 8.0.26 `
+    --query "DBEngineVersions[*].[Engine,EngineVersion,DBEngineDescription]"
 ```
 
 ====
