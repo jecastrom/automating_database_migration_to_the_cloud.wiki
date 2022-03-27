@@ -108,7 +108,9 @@ image::https://user-images.githubusercontent.com/63274055/160070801-db7beb24-b30
 === Associate the new parameter-group to the new RDS instance
 
 ```bash
-aws rds modify-db-instance --db-instance-identifier "sakila-aws" --db-parameter-group-name "superuser"
+aws rds modify-db-instance `
+    --db-instance-identifier "sakila-aws" `
+    --db-parameter-group-name "superuser"
 ```
 
 ====
@@ -125,12 +127,17 @@ aws rds describe-db-security-groups
 === Obtaining Security Group ID
 
 ```bash
-aws ec2 describe-security-groups --group-names default --query 'SecurityGroups[*].[GroupId]'
+aws ec2 describe-security-groups `
+    --group-names default `
+    --query 'SecurityGroups[*].[GroupId]'
 ```
 
 === Add inbound rule to security group
 
 ```bash
-aws ec2 authorize-security-group-ingress --group-id sg-0f0fe8fea19b7b391 --protocol tcp --port 3306 --cidr 90.186.84.137/32
+aws ec2 authorize-security-group-ingress `
+    --group-id sg-0f0fe8fea19b7b391 `
+    --protocol tcp --port 3306 `
+    --cidr 52.47.83.107/32
 ```
 
