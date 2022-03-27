@@ -52,7 +52,7 @@ image::{banner}[width=1200]
 * AWS CLI v2 + JMESPath query language for JSON
 
 
-On the AWS CLI I have set the default outputs as json however I will specify to --output table option so the output is more aesthetically pleasing whenever possible.
+On the AWS CLI I have set the default outputs as json however it is possible to specify the --output as table, text, yaml and yaml-stream.
 
 == Important considerations before loading the DB to AWS
 
