@@ -76,6 +76,7 @@ We run the following command to create the backup:
 ```js
 util.dumpSchemas(["sakila"], "backup-sak-aws",{routines:true, compatibility: ["strip_definers", "strip_restricted_grants"]})
 ```
+
 === `util.dumpSchemas()` function explained
 
 * `util.dumpSchemas(["sakila"]` Command to run the dump utility on the "schema" we choose.
@@ -93,7 +94,7 @@ util.dumpSchemas(["sakila"], "backup-sak-aws",{routines:true, compatibility: ["s
 ** `strip_restricted_grants` Certain privileges are restricted in Cloud Database Services. Attempting to create users granting these privileges would fail, so this option allows dumped GRANT statements to be stripped of these privileges.
 
 
-image::https://user-images.githubusercontent.com/63274055/159908554-b69db053-101d-43b9-b7b1-603b4069d794.gif[width=900]
+image::https://user-images.githubusercontent.com/63274055/159908554-b69db053-101d-43b9-b7b1-603b4069d794.gif[width=1200]
 
 Data files produced by the MySQL Shell Schema Dump Utility include DDL files for creating the schema structure, compressed .tsv files that contain the data, and .json metadata files.
 
