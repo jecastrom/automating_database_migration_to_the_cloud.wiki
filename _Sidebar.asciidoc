@@ -6,31 +6,31 @@
 
 *Wiki*
 
-* {home-page}[Home]
+* {home-page}[`*_Home_*`]
+
 
 ====
 ''''
 ====
 
-`*_Setting up our environment_*`
 
 
-* {start}[Getting Started]
-
-====
-''''
-====
-
-* {export}[Exporting the database]
+* {start}[`*_Getting Started_*`]
 
 ====
 ''''
 ====
 
-* {preimport}[Before importing the database]
+* {export}[`*_Exporting the database_*`]
 
 ====
 ''''
 ====
 
-* {last}[Restoring the database to AWS RDS and scripting the process]
+* {preimport}[`*_Before importing the database_*`]
+
+====
+''''
+====
+
+* {last}[`*_Restoring the database to AWS RDS and scripting the process_*`]
