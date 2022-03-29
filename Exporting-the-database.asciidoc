@@ -111,7 +111,7 @@ image::https://user-images.githubusercontent.com/63274055/160140660-1174385a-fe1
 
 
 ```
-util.dumpInstance("my_instance_dump", {threads: 88, routines:true, compatibility: ["strip_definers", "strip_restricted_grants"]})
+util.dumpInstance(""C:/Users/jcast/data/my_instance_dump"")
 ```
 ====
 ''''
