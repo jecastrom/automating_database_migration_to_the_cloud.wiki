@@ -49,6 +49,6 @@ image::{banner}[width=1200]
 * Loading the database using the MySQL Shell `util.loadDump()` function to AWS RDS
 
 ```js
-util.loadDump("sakila-aws", {threads: 16, deferTableIndexes: "all"})
+util.loadDump("C:/Users/jcast/data/my_dump_schema", {threads: 16})
 ```
 
