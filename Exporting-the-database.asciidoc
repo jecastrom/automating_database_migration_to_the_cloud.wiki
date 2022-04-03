@@ -120,7 +120,7 @@ The first argument of the function is the path where the dump will be stored. If
 \connect backup_user@localhost
 ```
 ```js
-util.dumpInstance("C:/Users/jcast/data/my_dump_schema")
+util.dumpInstance("C:/Users/jcast/data/my_instance_dump")
 ```
 
 
