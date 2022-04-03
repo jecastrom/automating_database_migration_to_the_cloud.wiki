@@ -49,6 +49,6 @@ image::{banner}[width=1200]
 * Loading the database using the MySQL Shell `util.loadDump()` function to AWS RDS
 
 ```js
-util.loadDump("C:/Users/jcast/data/my_instance_dump", {threads: 16})
+util.loadDump("C:/Users/jcast/data/my_instance_dump", {threads: 44})
 ```
 
