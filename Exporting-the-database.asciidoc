@@ -250,28 +250,12 @@ Here is a recap of the options available for this function: For more details on 
 The following are Options to be applied to the dumps intended to be loaded to MySQL Database Service and Oracle Cloud Infrastructure. They also apply to  AWS RDS. 
 
 
-[.result]
-====
-[cols="1,1,1,1,1", options="header"]
-.Dump: Options for filtering
-|===
-|Option
-|Value
-|Default
-|Example
-|Description
-
-|compatibility: 
-|strip_definers
-|----
-|util.dumpInstance("C:/Users/jcast/data/my_instance_dump", {threads: 44, compatibility: ["strip_definers"]})
-|Remove the DEFINER clause from views, routines, events, and triggers, so these objects are created with the default definer (the user invoking the schema), and change the SQL SECURITY clause for views and routines to specify INVOKER instead of DEFINER. Cloud databases require special privileges to create these objects with a definer other than the user loading the schema. If your security model requires that views and routines have more privileges than the account querying or calling them, you must manually modify the schema before loading it.
-
-|===
-====
-
-
-
+[horizontal]
+Option:: compatibility
+Value:: strip_definers
+Default:: ----
+Example::: util.dumpInstance("C:/Users/jcast/data/my_instance_dump", {threads: 44, compatibility: ["strip_definers"]})
+Description:: Remove the DEFINER clause from views, routines, events, and triggers, so these objects are created with the default definer (the user invoking the schema), and change the SQL SECURITY clause for views and routines to specify INVOKER instead of DEFINER. Cloud databases require special privileges to create these objects with a definer other than the user loading the schema. If your security model requires that views and routines have more privileges than the account querying or calling them, you must manually modify the schema before loading it.
 
 
 
