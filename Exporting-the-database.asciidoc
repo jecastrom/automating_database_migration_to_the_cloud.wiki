@@ -100,15 +100,7 @@ The first argument of the function is the path where the dump will be stored. If
 
 ** The DDL and SQL files are created. There is one .SQL file and a JSON for every table.
 
-** Chunks of data are created and compresses them by default (Zstd compression).footnote:[{fn-zstd}]
-
-
-
-
-
-
-
-
+** Chunks of data are created and compressed them by default (Zstd compression).footnote:[{fn-zstd}]
 
 
 ====
@@ -122,6 +114,11 @@ The first argument of the function is the path where the dump will be stored. If
 ```js
 util.dumpInstance("C:/Users/jcast/data/my_instance_dump")
 ```
+
+In my particular case, I will use:
+
+´``
+util.dumpInstance("C:/Users/jcast/data/my_instance_dump", {threads: 44, compatibility: ["strip_definers"]})
 
 
 Data files produced by the MySQL Shell Schema Dump Utility include DDL files for creating the schema structure, compressed .tsv files that contain the data, and .json metadata files.
@@ -137,7 +134,7 @@ image::https://user-images.githubusercontent.com/63274055/160140660-1174385a-fe1
 
 === Creating a dump directly onto a cloud storage bucket
 
-The MySQL Shell Dump Utilities support the export directly into a `Oracle Cloud Infrastructure Object Storage bucket`. However to export a dump into an AWS S3 is currently not supportted:
+The MySQL Shell Dump Utilities support the export directly into an `Oracle Cloud Infrastructure Object Storage bucket`. However, exporting a dump into an AWS S3 is currently not supported:
 
 WARNING: Util.dumpInstance: Directory handling for s3 protocol is not supported. (ArgumentError)
 
@@ -146,7 +143,7 @@ WARNING: Util.dumpInstance: Directory handling for s3 protocol is not supported.
 ''''
 ====
 
-Here is a recap of the options available for this function: For more details on this options, go to the documentation for the Dump Instance Utility at the footer of this page.
+Here is a recap of the options available for this function: For more details on these options, go to the documentation for the Dump Instance Utility at the footer of this page.
 
 
 [.result]
@@ -248,6 +245,35 @@ Here is a recap of the options available for this function: For more details on 
 
 |===
 ====
+
+
+The following are Options to be applied to the dumps intended to be loaded to MySQL Database Service and Oracle Cloud Infrastructure. They also apply to  AWS RDS. 
+
+
+[.result]
+====
+[cols="1,1,1,1,1", options="header"]
+.Dump: Options for filtering
+|===
+|Option
+|Value
+|Default
+|Example
+|Description
+
+|compatibility: 
+|strip_definers
+|----
+|util.dumpInstance("C:/Users/jcast/data/my_instance_dump", {threads: 44, compatibility: ["strip_definers"]})
+|Remove the DEFINER clause from views, routines, events, and triggers, so these objects are created with the default definer (the user invoking the schema), and change the SQL SECURITY clause for views and routines to specify INVOKER instead of DEFINER. Cloud databases require special privileges to create these objects with a definer other than the user loading the schema. If your security model requires that views and routines have more privileges than the account querying or calling them, you must manually modify the schema before loading it.
+
+|===
+====
+
+
+
+
+
 
 == Creating a dump of the entire database instance (Total of 10 schemas. 60 million rows)
 
