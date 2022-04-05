@@ -108,13 +108,16 @@ The first argument of the function is the path where the dump will be stored. If
 ====
 
 
-```js
+```
 \connect backup_user@localhost
 ```
 
-´``
+
+
+```
 util.dumpInstance("C:/Users/jcast/data/my_instance_dump", {compatibility: ["strip_definers", "strip_restricted_grants"]})
 ```
+
 
 Data files produced by the MySQL Shell Schema Dump Utility include DDL files for creating the schema structure, compressed .tsv files that contain the data, and .json metadata files.
 
