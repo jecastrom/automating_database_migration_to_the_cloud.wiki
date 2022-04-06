@@ -104,7 +104,7 @@ The error arises when we try to import or load schema(s) or an instance dump tha
 
 * SUPER user privileges are required on the AWS RDS user running the import to be able to load 
 the database with `user-defined SQL code`. This can be achieved by creating 
-a new Parameter Group, adding the log_bin_trust_function_creators and setting its value to ’1′.
+a new Parameter Group, adding the `log_bin_trust_function_creators` and setting its value to ’1′.
 
 The above steps should only be done temporarily in order to import databases. Once the import is complete, we should replace the custom parameter group my the default one. This will ensure that the AWS RDS instance remains secure. The above steps should only be done temporarily in order to import databases. Once the import is complete, we should replace the customed parameter group my the default one. This will ensure that the AWS RDS instance remains secure.
 
