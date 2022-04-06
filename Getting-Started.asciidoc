@@ -92,17 +92,23 @@ image::https://user-images.githubusercontent.com/63274055/159787786-84ca87ab-ade
 
 `*_Cause:_*` 
 
-The error arises when we try to import functions or triggers. The error arises only if the `binary logging` option, which is required for the replication, is `turned on` for the MySQL server.
+The error arises when we try to import or load schema(s) or an instance dump that contains functions, store procedures, triggers, basically any type of routine or user-defined code. These elements have attached a DEFINER clause that specifies the MySQL account to be used when checking access privileges at routine execution. Not everyone has privileges for routine execution, but the account that created such an element.
 
 `*_Solutions:_*`
 
+1.- Exporting the schema or instance without routines by applying the `{routines: false}` filter option
+
+2.- Exporting the schema or instance with the routines applying the compatibility option `{compatibility: ["strip_definers"]}` filter option
+
+3.- Exporting the schema or instance as it is,  with no filtering, the following its needed:
+
 * SUPER user privileges are required on the AWS RDS user running the import to be able to load 
-the database with `user defined SQL code`. This can be achieved by creating 
-a new Parameter Group, adding the log_bin_trust_function_creators and set its value to ’1′.
+the database with `user-defined SQL code`. This can be achieved by creating 
+a new Parameter Group, adding the log_bin_trust_function_creators and setting its value to ’1′.
 
-The above steps should only be done temporarily in order to import databases. Once the import is complete, we should replace the custom parameter-group my the default one. This will ensure that the AWS RDS instance remains secure.The above steps should only be done temporarily in order to import databases. Once the import is complete, we should replace the custom parameter-group my the default one. This will ensure that the AWS RDS instance remains secure.
+The above steps should only be done temporarily in order to import databases. Once the import is complete, we should replace the custom parameter group my the default one. This will ensure that the AWS RDS instance remains secure. The above steps should only be done temporarily in order to import databases. Once the import is complete, we should replace the customed parameter group my the default one. This will ensure that the AWS RDS instance remains secure.
 
-In this case I want to be able to import the Sakila database with all the store procedures, triggers and functions it has already done by me.
+In this case, I want to be able to import the DB instance with all the store procedures, triggers and functions it has already done by me, stripping the definer as I only want this database to practice.
 
 
 ====
