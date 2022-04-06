@@ -92,7 +92,7 @@ image::https://user-images.githubusercontent.com/63274055/159787786-84ca87ab-ade
 
 `*_Cause:_*` 
 
-The error arises when we try to import or load schema(s) or an instance dump that contains functions, store procedures, triggers, basically any type of routine or user-defined code. These elements have attached a DEFINER clause that specifies the MySQL account to be used when checking access privileges at routine execution. Not everyone has privileges for routine execution, but the account that created such an element.
+The error arises when we try to import or load schema(s) or an instance dump that contains functions, store procedures, triggers, basically any type of routine or user-defined code. These elements have attached with them a DEFINER clause that specifies the MySQL account to be used when checking access privileges at routine execution. Not everyone has privileges for routine execution, but the account that created such an element.
 
 `*_Solutions:_*`
 
