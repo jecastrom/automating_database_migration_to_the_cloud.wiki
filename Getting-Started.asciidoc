@@ -96,9 +96,9 @@ The error arises when we try to import or load schema(s) or an instance dump tha
 
 `*_Solutions:_*`
 
-1.- Exporting the schema or instance without routines by applying the `{routines: false}` filter option
+1.- Exporting the schema or instance without routines by applying the `{routines: false}` filter option.
 
-2.- Exporting the schema or instance with the routines applying the compatibility option `{compatibility: ["strip_definers"]}` filter option
+2.- Exporting the schema or instance with the routines applying the compatibility option `{compatibility: ["strip_definers"]}` filter option.
 
 3.- Exporting the schema or instance as it is,  with no filtering, the following its needed:
 
