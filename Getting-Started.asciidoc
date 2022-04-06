@@ -69,7 +69,7 @@ SET PERSIST local_infile = 1;
 
 * A common error message when loading databases to AWS RDS is:
 
-WARNING: Error processing schema •sakila• : You do not have the SUPER privilege and binary logging is enabled 
+WARNING: Error processing schema •name_of_schema_or_instance• : You do not have the SUPER privilege and binary logging is enabled 
 (you want to use the less safe variable) 
 il.10adDump: You do not have the SUPER privilege and binary logging is enabled (you want to use t 
 he less safe 10 variable) (MYSQLSH 1419) 
