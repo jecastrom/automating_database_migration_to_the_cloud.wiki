@@ -115,7 +115,7 @@ The first argument of the function is the path where the dump will be stored. If
 
 
 ```
-util.dumpInstance("C:/Users/jcast/data/my_instance_dump", {compatibility: ["strip_definers", "strip_restricted_grants"]})
+util.dumpInstance("C:/Users/jcast/data/my_instance_dump", {compatibility: ["strip_definers"]})
 ```
 
 
