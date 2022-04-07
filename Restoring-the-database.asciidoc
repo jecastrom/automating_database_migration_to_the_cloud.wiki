@@ -52,4 +52,4 @@ image::{banner}[width=1200]
 util.loadDump("C:/Users/jcast/data/my_instance_dump", {threads: 20})
 ```
   
-image::https://github.com/jecastrom/automating_database_migration_to_the_cloud/blob/main/img/instanceload.gif[width=900]
+image::https://github.com/jecastrom/automating_database_migration_to_the_cloud/blob/main/img/instanceload.gif[width=1000]
