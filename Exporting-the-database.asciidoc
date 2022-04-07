@@ -150,6 +150,7 @@ WARNING: Util.dumpInstance: Directory handling for s3 protocol is not supported.
 ====
 ''''
 ====
+== Options
 
 Here is a recap of the options available for this function: For more details on these options, go to the documentation for the Dump Instance Utility at the footer of this page.
 
