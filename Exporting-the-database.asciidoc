@@ -125,6 +125,8 @@ Unlike the `mysqldump` utility that outputs only one file, `Utility Dump Schema,
 
 The utility does this to increase performance on data streaming. Instead of having only one file with create table statements, one after the other, the tables are spread in different chucks and loaded in parallel, all at the same time with a high number of simultaneous threads connections to the new instance.
 
+image::https://user-images.githubusercontent.com/63274055/160140660-1174385a-fe12-4549-8f1e-ff3846750cca.png[width=600]
+
 ====
 ''''
 ====
@@ -138,7 +140,7 @@ The options for the dump I used:
 
 * "strip_definers": This option removes the DEFINER clause from routines, events, triggers in order for these objects to be created with the user making the dump rather than leaving them with the user that initially created them (the DEFINER)
 
-image::https://user-images.githubusercontent.com/63274055/160140660-1174385a-fe12-4549-8f1e-ff3846750cca.png[width=600]
+
 
 === Creating a dump directly onto a cloud storage bucket
 
