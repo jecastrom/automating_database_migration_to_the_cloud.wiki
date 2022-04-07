@@ -132,13 +132,7 @@ image::https://user-images.githubusercontent.com/63274055/160140660-1174385a-fe1
 ====
 
 
-To create this dump I used a localhost account with the following privileges:
 
-`SELECT`, `RELOAD`, `SHOW VIEW`, `EVENT`, `TRIGGER`, `BACKUP_ADMIN`, `REPLICATION CLIENT`.
-
-The options for the dump I used:
-
-* "strip_definers": This option removes the DEFINER clause from routines, events, triggers in order for these objects to be created with the user making the dump rather than leaving them with the user that initially created them (the DEFINER)
 
 
 
@@ -278,6 +272,14 @@ Description:: Remove specific privileges that are restricted by MySQL Database S
 
 
 == Creating a dump of the entire database instance (Total of 10 schemas. 60 million rows)
+
+To create this dump I used a localhost account with the following privileges:
+
+`SELECT`, `RELOAD`, `SHOW VIEW`, `EVENT`, `TRIGGER`, `BACKUP_ADMIN`, `REPLICATION CLIENT`.
+
+The options for the dump I used:
+
+* "strip_definers": This option removes the DEFINER clause from routines, events, triggers in order for these objects to be created with the user making the dump rather than leaving them with the user that initially created them (the DEFINER)
 
 ====
 ''''
